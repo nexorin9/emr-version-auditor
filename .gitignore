@@ -1,0 +1,57 @@
+# Environment
+.env
+.venv/
+venv/
+node_modules/
+
+# Build and distribution
+dist/
+build/
+target/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+coverage/
+__pycache__/
+*.pyc
+*.pyo
+
+# Linting and type checking
+.mypy_cache/
+.ruff_cache/
+.ruff/
+
+# Development
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+
+# Data (keep sample data)
+# data/*
+
+# Score and round metadata (do not publish)
+score.json
+round_*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Environment variables example
+.env.example
